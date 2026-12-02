@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+data/corpus/raw/
+data/embedding_cache.jsonl
+solr-data/
+results/*.tmp

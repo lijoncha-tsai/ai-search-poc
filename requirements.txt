@@ -1,0 +1,6 @@
+requests>=2.31
+beautifulsoup4>=4.12
+
+# Hosted engine adapters (install only what you evaluate):
+# azure-search-documents>=11.6
+# openai>=1.50

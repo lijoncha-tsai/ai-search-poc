@@ -1,0 +1,19 @@
+{"qid": "n.en-us.001", "type": "natural_language", "lang": "en-us", "query": "what can i use azure ai search for", "slug": "azure/search/search-what-is-azure-search", "source": "authored"}
+{"qid": "n.en-us.002", "type": "natural_language", "lang": "en-us", "query": "how does a lucene query actually get executed", "slug": "azure/search/search-lucene-query-architecture", "source": "authored"}
+{"qid": "n.en-us.003", "type": "natural_language", "lang": "en-us", "query": "steps to build a vector search index", "slug": "azure/search/search-get-started-vector", "source": "authored"}
+{"qid": "n.en-us.004", "type": "natural_language", "lang": "en-us", "query": "how do i turn on semantic ranking for a query", "slug": "azure/search/search-get-started-semantic", "source": "authored"}
+{"qid": "n.en-us.005", "type": "natural_language", "lang": "en-us", "query": "how to define fields when creating an index", "slug": "azure/search/search-how-to-create-search-index", "source": "authored"}
+{"qid": "n.en-us.006", "type": "natural_language", "lang": "en-us", "query": "how to make searches treat different words as equivalent", "slug": "azure/search/search-synonyms", "source": "authored"}
+{"qid": "n.en-us.007", "type": "natural_language", "lang": "en-us", "query": "how do i query a vector field directly", "slug": "azure/search/vector-search-overview", "source": "authored"}
+{"qid": "n.en-us.008", "type": "natural_language", "lang": "en-us", "query": "can an agent call bing search as a tool", "slug": "azure/ai-foundry/agents/how-to/tools/bing-grounding", "source": "authored"}
+{"qid": "n.en-us.009", "type": "natural_language", "lang": "en-us", "query": "what is an agent in azure ai foundry", "slug": "azure/ai-foundry/agents/overview", "source": "authored"}
+{"qid": "n.ja-jp.001", "type": "natural_language", "lang": "ja-jp", "query": "Azure AI Search は何に使えますか", "slug": "azure/search/search-what-is-azure-search", "source": "authored"}
+{"qid": "n.ja-jp.002", "type": "natural_language", "lang": "ja-jp", "query": "ベクトル検索を始める手順を知りたい", "slug": "azure/search/search-get-started-vector", "source": "authored"}
+{"qid": "n.ja-jp.003", "type": "natural_language", "lang": "ja-jp", "query": "セマンティックランカーを有効にする方法", "slug": "azure/search/search-get-started-semantic", "source": "authored"}
+{"qid": "n.ja-jp.004", "type": "natural_language", "lang": "ja-jp", "query": "インデックスを作るときフィールドをどう定義するか", "slug": "azure/search/search-how-to-create-search-index", "source": "authored"}
+{"qid": "n.ja-jp.005", "type": "natural_language", "lang": "ja-jp", "query": "エージェントに Bing 検索を使わせられますか", "slug": "azure/ai-foundry/agents/how-to/tools/bing-grounding", "source": "authored"}
+{"qid": "n.zh-tw.001", "type": "natural_language", "lang": "zh-tw", "query": "Azure AI Search 可以用來做什麼", "slug": "azure/search/search-what-is-azure-search", "source": "authored"}
+{"qid": "n.zh-tw.002", "type": "natural_language", "lang": "zh-tw", "query": "要怎麼開始使用向量搜尋", "slug": "azure/search/search-get-started-vector", "source": "authored"}
+{"qid": "n.zh-tw.003", "type": "natural_language", "lang": "zh-tw", "query": "如何啟用語意排序", "slug": "azure/search/search-get-started-semantic", "source": "authored"}
+{"qid": "n.zh-tw.004", "type": "natural_language", "lang": "zh-tw", "query": "建立索引時要怎麼定義欄位", "slug": "azure/search/search-how-to-create-search-index", "source": "authored"}
+{"qid": "n.zh-tw.005", "type": "natural_language", "lang": "zh-tw", "query": "可以讓代理程式使用 Bing 搜尋嗎", "slug": "azure/ai-foundry/agents/how-to/tools/bing-grounding", "source": "authored"}

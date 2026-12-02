@@ -1,0 +1,16 @@
+# Canonical Microsoft Learn slugs (locale-independent), one per line.
+# The fetcher retrieves each slug in every configured locale and keeps the
+# union of documents that exist. Only slugs available in all three locales
+# (en-us, ja-jp, zh-tw) are usable for the trilingual benchmark; missing
+# locales are recorded in manifest.json.
+#
+# Selection rule (v1): Azure AI Search core guides + Azure AI Foundry agents.
+azure/search/search-what-is-azure-search
+azure/search/search-lucene-query-architecture
+azure/search/search-get-started-vector
+azure/search/search-get-started-semantic
+azure/search/search-how-to-create-search-index
+azure/search/search-synonyms
+azure/search/vector-search-overview
+azure/ai-foundry/agents/how-to/tools/bing-grounding
+azure/ai-foundry/agents/overview

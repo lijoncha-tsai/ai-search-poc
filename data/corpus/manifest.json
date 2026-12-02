@@ -1,0 +1,230 @@
+{
+  "dataset": "learn-docs-trilingual",
+  "version": "v1",
+  "snapshot_id": "56c181434b2e7bbd",
+  "fetched_at": "2026-12-02T02:49:02+00:00",
+  "source": "https://learn.microsoft.com",
+  "source_license": "CC-BY-4.0",
+  "locales": [
+    "en-us",
+    "ja-jp",
+    "zh-tw"
+  ],
+  "slugs": [
+    "azure/search/search-what-is-azure-search",
+    "azure/search/search-lucene-query-architecture",
+    "azure/search/search-get-started-vector",
+    "azure/search/search-get-started-semantic",
+    "azure/search/search-how-to-create-search-index",
+    "azure/search/search-synonyms",
+    "azure/search/vector-search-overview",
+    "azure/ai-foundry/agents/how-to/tools/bing-grounding",
+    "azure/ai-foundry/agents/overview"
+  ],
+  "trilingual_slugs": [
+    "azure/ai-foundry/agents/how-to/tools/bing-grounding",
+    "azure/ai-foundry/agents/overview",
+    "azure/search/search-get-started-semantic",
+    "azure/search/search-get-started-vector",
+    "azure/search/search-how-to-create-search-index",
+    "azure/search/search-lucene-query-architecture",
+    "azure/search/search-synonyms",
+    "azure/search/search-what-is-azure-search",
+    "azure/search/vector-search-overview"
+  ],
+  "documents": 27,
+  "max_content_chars": 4000,
+  "missing": [],
+  "docs_sha256": "56c181434b2e7bbd36fbe412ae0aa6a4b82c4e0a80bf48dad8a51d9d33bc62db",
+  "records": [
+    {
+      "docid": "en-us/azure/search/search-what-is-azure-search",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search",
+      "sha256_html": "73fb73d61cb3fc0842bef3c02fb1be075b02a3b77324f3a4dad34b56c2f88fbe",
+      "sha256_content": "9d1f5e14171041e0c20a036d2ff5a6189ada2d992870766ebc93b60588ae9a45",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/search/search-what-is-azure-search",
+      "url": "https://learn.microsoft.com/ja-jp/azure/search/search-what-is-azure-search",
+      "sha256_html": "44f89de9da6f81f34de1b83cc9429eff07314c10ccc8c2da0e261562d99bd50b",
+      "sha256_content": "fa0376efd6c98abc61faa378fbe3986022aa9ac9d177e1b80688cc88493a3c61",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/search/search-what-is-azure-search",
+      "url": "https://learn.microsoft.com/zh-tw/azure/search/search-what-is-azure-search",
+      "sha256_html": "eeb95f5b708114cfd9574a5649f592271a9ccfab5d88ca773f6d722be49d46be",
+      "sha256_content": "87ea9906e19083c95803b5277c2aeacc39dfe758b3fc4fb1ce68f3edc5b7e99b",
+      "content_truncated": false
+    },
+    {
+      "docid": "en-us/azure/search/search-lucene-query-architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-lucene-query-architecture",
+      "sha256_html": "5ca15e8bb4a8ecefb46908168c64ad546c2fa5f0ebf056d8f4ae2dd72d43556d",
+      "sha256_content": "82b46d15611ef36d9bf967aba2cb49e60b8fab9d793392648e60b90e8a8a188b",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/search/search-lucene-query-architecture",
+      "url": "https://learn.microsoft.com/ja-jp/azure/search/search-lucene-query-architecture",
+      "sha256_html": "ee5812c26f8e0662158fa17298152f1c5a2001ecb47fd1befe71fe53532aa72f",
+      "sha256_content": "c6ed0205562df1baa319cc6d7789b59cea668acb00d084422ac53bcbf67ae264",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/search/search-lucene-query-architecture",
+      "url": "https://learn.microsoft.com/zh-tw/azure/search/search-lucene-query-architecture",
+      "sha256_html": "86e59017156ad87c8bfe9d8acd244861f49e51d9a9efd6b4162afee976c23cbd",
+      "sha256_content": "0a342ef8c459ecf335642ac4eaf1c88bd2941ed555175fc95a2e03203fa8f95d",
+      "content_truncated": true
+    },
+    {
+      "docid": "en-us/azure/search/search-get-started-vector",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-get-started-vector",
+      "sha256_html": "5ccf5dcf356fe4c395fd9260f280a1ca65338667bb79c955c77015812f84defa",
+      "sha256_content": "40dd13b3ca89dd0995057d5fbb02ec9605463d6b58ff6a300c8c9c882467862e",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/search/search-get-started-vector",
+      "url": "https://learn.microsoft.com/ja-jp/azure/search/search-get-started-vector",
+      "sha256_html": "03ac844e9d2579e844261204aa827e0e330e53fc530f332c7a5a0deb8a9cd888",
+      "sha256_content": "20a4158b79935426cbd3afdfce79ad76115649ad2374cacb1a57722dc47c98b1",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/search/search-get-started-vector",
+      "url": "https://learn.microsoft.com/zh-tw/azure/search/search-get-started-vector",
+      "sha256_html": "bda4ca05e4c5855ba42ad69e5fa84a0a3bb2cb548bb01c911baffa7be5f24532",
+      "sha256_content": "12a916ae066032137d5252a0136a9e70b204779faeadb755c0093bd349200aaa",
+      "content_truncated": true
+    },
+    {
+      "docid": "en-us/azure/search/search-get-started-semantic",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-get-started-semantic",
+      "sha256_html": "36869170e3f6beeed10c07c1dab482c10882e2ebd3f33f0592f19f7598885aa1",
+      "sha256_content": "0b641a39ce3ef9979e4b57108bbb511eacd5d60598a89a861a29f568077c4ae4",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/search/search-get-started-semantic",
+      "url": "https://learn.microsoft.com/ja-jp/azure/search/search-get-started-semantic",
+      "sha256_html": "a82e9aa28549f0a11de0fbfb202a42df6a104af0a906966c6712bfb8190f8210",
+      "sha256_content": "0046493237f5f9cb033a8efd15befa43be94ba0d402198eeedff1fbd8d4bbc72",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/search/search-get-started-semantic",
+      "url": "https://learn.microsoft.com/zh-tw/azure/search/search-get-started-semantic",
+      "sha256_html": "55c179a4d9a973cf390c9cb0fe1c78b732a33b3e7457299e71f3c9c3b67a36e8",
+      "sha256_content": "0b4ba93bdb706a9c9f5ad628551ea30c173307af20e6b0feed17a29f6ce59505",
+      "content_truncated": true
+    },
+    {
+      "docid": "en-us/azure/search/search-how-to-create-search-index",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-how-to-create-search-index",
+      "sha256_html": "6b4f0ffa06c0cb18652c01b34fe06f177716d52f7bf496d987bb746da056f548",
+      "sha256_content": "770325f34a04e7c5e343021ff4563d7aa080d8bc8fbdf9798f9fb2f229542b60",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/search/search-how-to-create-search-index",
+      "url": "https://learn.microsoft.com/ja-jp/azure/search/search-how-to-create-search-index",
+      "sha256_html": "c1b37830d4e4a11caf351c4185c50b0f6e93f943eff2e7ebbe58c0cd0e50edb7",
+      "sha256_content": "761e9b1649597aa8e3fb439656e10d020c682be1dbf58e50c9d29aaeacb29b27",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/search/search-how-to-create-search-index",
+      "url": "https://learn.microsoft.com/zh-tw/azure/search/search-how-to-create-search-index",
+      "sha256_html": "4baf32250b2f9dc17ab34e8512d2f2d3977ffcafa4d5a216c4a922eae54e2dc7",
+      "sha256_content": "e07632f9e2900e03a94ea845cfb43454e93ae521b6b442a423d84b7ee2a92241",
+      "content_truncated": true
+    },
+    {
+      "docid": "en-us/azure/search/search-synonyms",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-synonyms",
+      "sha256_html": "2f1929e362d3017637573797561316bfdcdddf16083bec66cda170de7af68e44",
+      "sha256_content": "61707eb9c016d20c97ca705d420ad56a23e0698e7049fda6efe08813ec1d550e",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/search/search-synonyms",
+      "url": "https://learn.microsoft.com/ja-jp/azure/search/search-synonyms",
+      "sha256_html": "f6eae67c1ef9c7e550534a27c44dbd783b97dc5ad0aedad3fdb3d2481ab2f54f",
+      "sha256_content": "3ea3513f25740c8263f8bf9a314d78351daa2cfe004f660ac1f3d46b22415671",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/search/search-synonyms",
+      "url": "https://learn.microsoft.com/zh-tw/azure/search/search-synonyms",
+      "sha256_html": "26bd16fcc240a745ac3e6c70840da8575e612224bf2be2642b9d2ac5b8fa8e9b",
+      "sha256_content": "3b58d113c54ef993a0a8442e8a296da2238ff27b86db36bdc700a0cd9b15e2d8",
+      "content_truncated": false
+    },
+    {
+      "docid": "en-us/azure/search/vector-search-overview",
+      "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview",
+      "sha256_html": "ce4dfc892cd96681a5681b0839cf584fb0e46b4ff4e66c0c5fb48124174f9154",
+      "sha256_content": "5d6e6bcc4f1228cb2021444468edbdd58c916e7d20ced3d317f9e3278a9c59c0",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/search/vector-search-overview",
+      "url": "https://learn.microsoft.com/ja-jp/azure/search/vector-search-overview",
+      "sha256_html": "3a35152a7f2834c73a1c95af3ba4bdeba0dc475b078c97cb8e05e6d597c78b4b",
+      "sha256_content": "62e678301fe4890c6d656cd05d098d074ddfe175c0cef40c96aeb06a742e0029",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/search/vector-search-overview",
+      "url": "https://learn.microsoft.com/zh-tw/azure/search/vector-search-overview",
+      "sha256_html": "ea0534e65869625d817357a9d7c1d6c5396e12ce413a600a5f83df732e649692",
+      "sha256_content": "ff761ed6a6667b85c2db0fb0264edd6c58684b3d1439c90046f4b8fea02c28bb",
+      "content_truncated": false
+    },
+    {
+      "docid": "en-us/azure/ai-foundry/agents/how-to/tools/bing-grounding",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding",
+      "sha256_html": "97016c66c715b7d3046a1056625c29216eaf27ef5dd27350374bbaa9316943da",
+      "sha256_content": "d82d2492eea111b1efc83c18549e714a2250480689e3db50020503c20a4e41ed",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/ai-foundry/agents/how-to/tools/bing-grounding",
+      "url": "https://learn.microsoft.com/ja-jp/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding",
+      "sha256_html": "0ec09e0f2ebb41f438e9d52c0fa8f09ee0f28eada3d0bb46e24091598eae8853",
+      "sha256_content": "a645d16f487ccd0900886a4e9d7d09388da582fbf677df70430be22bb7ed3c43",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/ai-foundry/agents/how-to/tools/bing-grounding",
+      "url": "https://learn.microsoft.com/zh-tw/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding",
+      "sha256_html": "ffff59d0c97557909b8d67565a59933711caff21cd86c3e18b88194f35862b44",
+      "sha256_content": "59f30da892d46734c4c8edf28c9def0f9a8a5868f4e10b06f85b9eef6fac37b5",
+      "content_truncated": true
+    },
+    {
+      "docid": "en-us/azure/ai-foundry/agents/overview",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+      "sha256_html": "aacb89449772e5acbd4bde6a449236a17fdc910c36498b2772ab3c4ac016585a",
+      "sha256_content": "ec508448ee3f64145a2b87a795e79bc4937a37a45b7e791d879c36976282fc3c",
+      "content_truncated": true
+    },
+    {
+      "docid": "ja-jp/azure/ai-foundry/agents/overview",
+      "url": "https://learn.microsoft.com/ja-jp/azure/foundry/agents/overview",
+      "sha256_html": "7b824737c75d456cf7f39be5b8c479945f389397d056eee9066bccb764ae7e6d",
+      "sha256_content": "95fbdc733670263f14aecf144070d5395cd4e7b711c43cde1a7708ae1a9e018e",
+      "content_truncated": true
+    },
+    {
+      "docid": "zh-tw/azure/ai-foundry/agents/overview",
+      "url": "https://learn.microsoft.com/zh-tw/azure/foundry/agents/overview",
+      "sha256_html": "6c91e1c95eb29c03e400cdeae30dec73192af3b32f81ea58c43b6b032fbed5d3",
+      "sha256_content": "4e55528f01da3a2541c85e3f635ee4f1f340a0967abbce34b625c29e3baa3114",
+      "content_truncated": true
+    }
+  ]
+}
